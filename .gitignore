@@ -1,0 +1,197 @@
+# ==========================================
+# SENSITIVE FILES - NEVER COMMIT THESE
+# ==========================================
+.env
+.env.local
+.env.*.local
+*.env
+!.env.example
+
+# Credentials and secrets
+*secret*
+*credential*
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+id_rsa*
+*.pub
+
+# Database credentials
+database.yml
+config/database.yml
+
+# ==========================================
+# PYTHON / DJANGO
+# ==========================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+*.sqlite
+*.sqlite3
+
+# Media and static files (optional - uncomment if you don't want to track uploads)
+# backend/media/
+# backend/static/
+
+# Django migrations (optional - uncomment if you want to ignore migrations)
+# */migrations/*
+# !*/migrations/__init__.py
+
+# ==========================================
+# NODE.JS / FRONTEND
+# ==========================================
+# Dependencies
+node_modules/
+jspm_packages/
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+.next/
+.nuxt/
+.cache/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Testing
+coverage/
+.nyc_output
+
+# Local environment
+*.local
+
+# ==========================================
+# IDE / EDITORS
+# ==========================================
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Visual Studio
+.vs/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ==========================================
+# OPERATING SYSTEM
+# ==========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ==========================================
+# BACKUP & TEMPORARY FILES
+# ==========================================
+*.bak
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.~lock.*
+
+# ==========================================
+# CERTIFICATES & KEYS
+# ==========================================
+*.crt
+*.der
+*.cer
+*.pem
+ssl/
+
+# ==========================================
+# DOCUMENTATION (optional)
+# ==========================================
+# Uncomment if you don't want to track certain docs
+# DEPLOYMENT*.md
+# CPANEL_DEPLOYMENT.md
+
+# ==========================================
+# MISC
+# ==========================================
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+celerybeat-schedule
+celerybeat.pid
